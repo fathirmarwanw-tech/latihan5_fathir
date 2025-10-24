@@ -1,0 +1,41 @@
+/* Layout 3 baris menggunakan CSS Grid */
+body {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Warna latar berbeda */
+.page-header {
+    background-color: #e5caa5;
+    text-align: center;
+    padding: 20px;
+}
+
+.main-article {
+    background-color: #fffbea;
+    padding: 20px;
+}
+
+.page-footer {
+    background-color: #c6c1ba;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Agar teks rapi dan mudah dibaca */
+article p {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* Gambar mengapung di sisi kiri paragraf */
+#gambar-artikel {
+    float: left;
+    margin: 0 15px 10px 0;
+    width: 150px;
+    height: auto;
+    border-radius: 5px;
+}
